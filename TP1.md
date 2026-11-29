@@ -69,7 +69,7 @@ Identifier les principaux éléments :
 ## 🛠️ Étape 4 : Création d’un premier job Freestyle
 - Cliquer sur Nouveau Item.
 
-- Nommer le job MonPremierJob.
+- Nommer le job <votre-nom>-freestyle.
 
 - Sélectionner Projet Freestyle, puis valider.
 
@@ -82,5 +82,38 @@ echo "Hello Jenkins! Mon premier job fonctionne !"
 
 - Vérifier les logs et la sortie dans la console.
 
-### 🎉 Félicitations ! Tu viens de lancer ton premier job Jenkins.
+## 🛠️ Étape 5 : Création d’un premier job pipeline
 
+- Cliquer sur Nouveau Item.
+
+- Nommer le job <votre-nom>-pipeline.
+
+- Sélectionner pipeline, puis valider.
+
+- Dans la section pipeline --> script, coller le script groovy suivant :
+
+``` 
+pipeline {
+    agent any
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building...'
+            }
+        }
+        stage('Test') {
+            steps {
+                echo 'Testing...'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying...'
+            }
+        }
+    }
+}
+```
+- Sauvegarder puis exécuter le job.
+
+- Vérifier les logs et la sortie dans la console.
