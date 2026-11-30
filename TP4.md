@@ -97,10 +97,15 @@ docker run --rm \
 Explication des principales options :
 
 --rm : Supprime le conteneur après exécution
+
 -v : Monte le répertoire du projet dans le conteneur
+
 --entrypoint jmeter : Lance explicitement l'exécutable JMeter
+
 -n : Exécution en mode non graphique
+
 -t : Indique le fichier de scénario
+
 -l : Indique le fichier de résultats
 
 
