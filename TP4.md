@@ -1,4 +1,4 @@
-# TP A - Automatisation des tests unitaires avec JUnit et Jenkins
+# TP A - Automatisation des tests unitaires avec JUnit et les test de performance avec Jmeter
 
 ## Contexte
 À la suite des TP précédents, vous disposez d'une pipeline Jenkins permettant de construire l'application Spring Petclinic et d'effectuer des analyses automatisées de la qualité du code.
